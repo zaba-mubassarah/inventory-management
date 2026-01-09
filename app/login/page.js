@@ -1,20 +1,23 @@
-import Image from 'next/image';
-import LeftSideImage from '../leftSideImage.jpg';
+import Image from "next/image";
+import LeftSideImage from "../leftSideImage.jpg";
 
 export default function LoginPage() {
   return (
     <div className="flex w-full h-screen">
       <div className="w-1/2 h-full bg-gray-200 flex flex-col justify-center items-center p-12">
-        <Image 
-          src={LeftSideImage} 
-          alt="Abstract background image" 
-          width={250} 
-          height={250} 
-          className="mb-8 rounded-full shadow-lg"
+        <Image
+          src={LeftSideImage}
+          alt="Abstract background image"
+          width={500}
+          height={500}
+          className="mb-8 shadow-lg"
         />
         <div className="text-center text-gray-800">
-          <h1 className="text-5xl font-bold mb-6">Welcome to PrideSys</h1>
-          <p className="text-xl">Your partner in innovation and technology.</p>
+          <h1 className="font-bold text-[32px] mb-6">Organize Everything</h1>
+          <p className="text-xl">
+            Keep track of your belongings, warranties, and important documents
+            all in one secure place.
+          </p>
         </div>
       </div>
       <div className="w-1/2 h-full p-12 flex flex-col justify-center items-center bg-gray-100">
